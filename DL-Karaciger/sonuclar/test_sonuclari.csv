@@ -1,0 +1,5 @@
+﻿,Accuracy,Precision,Recall,Specificity,F1,ROC-AUC
+Lojistik Regresyon,0.6057,0.8784,0.52,0.82,0.6533,0.7274
+Random Forest,0.6857,0.8125,0.728,0.58,0.7679,0.7475
+SVM (RBF),0.7314,0.7407,0.96,0.16,0.8362,0.7541
+MLP (Derin Öğrenme),0.6286,0.8659,0.568,0.78,0.686,0.7171

@@ -1,0 +1,580 @@
+{
+  "seed": 26,
+  "ortam": {
+    "tensorflow": "2.22.1",
+    "python": "3.12.10"
+  },
+  "veri": {
+    "ham_satir": 50000,
+    "silinen_tekrar": 420,
+    "kalan_satir": 49580,
+    "sinif_dagilimi": {
+      "positive": 24882,
+      "negative": 24698
+    },
+    "kelime_sayisi_ozet": {
+      "count": 49580.0,
+      "mean": 233.96,
+      "std": 173.1,
+      "min": 6.0,
+      "25%": 128.0,
+      "50%": 175.0,
+      "75%": 284.0,
+      "max": 2493.0
+    },
+    "egitim_ornek": 39664,
+    "test_ornek": 9916
+  },
+  "hiperparametreler": {
+    "KELIME_SAYISI": 10000,
+    "DIZI_UZUNLUGU": 200,
+    "GOMME_BOYUTU": 64,
+    "batch_size": 128,
+    "max_epoch": 8,
+    "patience": 2
+  },
+  "deneyler": [
+    {
+      "deney": "Baseline (LSTM-64, Dropout 0.5)",
+      "lstm_birim": 64,
+      "dropout": 0.5,
+      "bidirectional": false,
+      "parametre_sayisi": 673089,
+      "calisan_epoch": 3,
+      "en_iyi_epoch": 1,
+      "en_iyi_val_loss": 0.3161,
+      "test_accuracy": 0.8681,
+      "test_f1": 0.8681,
+      "test_auc": 0.9405,
+      "gecmis": {
+        "accuracy": [
+          0.7836,
+          0.8871,
+          0.9054
+        ],
+        "loss": [
+          0.4528,
+          0.2959,
+          0.2525
+        ],
+        "val_accuracy": [
+          0.8692,
+          0.865,
+          0.8731
+        ],
+        "val_loss": [
+          0.3161,
+          0.3564,
+          0.3198
+        ]
+      },
+      "karisiklik": [
+        [
+          4331,
+          609
+        ],
+        [
+          699,
+          4277
+        ]
+      ],
+      "report": {
+        "negative": {
+          "precision": 0.8610337972166998,
+          "recall": 0.8767206477732794,
+          "f1-score": 0.8688064192577734,
+          "support": 4940.0
+        },
+        "positive": {
+          "precision": 0.8753581661891118,
+          "recall": 0.8595257234726688,
+          "f1-score": 0.8673697018860271,
+          "support": 4976.0
+        },
+        "accuracy": 0.8680919725695845,
+        "macro avg": {
+          "precision": 0.8681959817029058,
+          "recall": 0.8681231856229741,
+          "f1-score": 0.8680880605719002,
+          "support": 9916.0
+        },
+        "weighted avg": {
+          "precision": 0.8682219839862362,
+          "recall": 0.8680919725695845,
+          "f1-score": 0.8680854525734439,
+          "support": 9916.0
+        }
+      }
+    },
+    {
+      "deney": "Deney 1 (LSTM-64, Dropout 0.2)",
+      "lstm_birim": 64,
+      "dropout": 0.2,
+      "bidirectional": false,
+      "parametre_sayisi": 673089,
+      "calisan_epoch": 4,
+      "en_iyi_epoch": 2,
+      "en_iyi_val_loss": 0.3139,
+      "test_accuracy": 0.869,
+      "test_f1": 0.869,
+      "test_auc": 0.9403,
+      "gecmis": {
+        "accuracy": [
+          0.774,
+          0.8879,
+          0.902,
+          0.912
+        ],
+        "loss": [
+          0.4675,
+          0.2877,
+          0.2548,
+          0.234
+        ],
+        "val_accuracy": [
+          0.8596,
+          0.8718,
+          0.8625,
+          0.8576
+        ],
+        "val_loss": [
+          0.3396,
+          0.3139,
+          0.3497,
+          0.3402
+        ]
+      },
+      "karisiklik": [
+        [
+          4399,
+          541
+        ],
+        [
+          758,
+          4218
+        ]
+      ],
+      "report": {
+        "negative": {
+          "precision": 0.8530153189839054,
+          "recall": 0.8904858299595142,
+          "f1-score": 0.8713479251262751,
+          "support": 4940.0
+        },
+        "positive": {
+          "precision": 0.8863206555999159,
+          "recall": 0.8476688102893891,
+          "f1-score": 0.8665639445300463,
+          "support": 4976.0
+        },
+        "accuracy": 0.8689995966115369,
+        "macro avg": {
+          "precision": 0.8696679872919106,
+          "recall": 0.8690773201244517,
+          "f1-score": 0.8689559348281607,
+          "support": 9916.0
+        },
+        "weighted avg": {
+          "precision": 0.8697284447403866,
+          "recall": 0.8689995966115369,
+          "f1-score": 0.86894725071655,
+          "support": 9916.0
+        }
+      }
+    },
+    {
+      "deney": "Deney 2 (LSTM-128, Dropout 0.5)",
+      "lstm_birim": 128,
+      "dropout": 0.5,
+      "bidirectional": false,
+      "parametre_sayisi": 738945,
+      "calisan_epoch": 4,
+      "en_iyi_epoch": 2,
+      "en_iyi_val_loss": 0.3271,
+      "test_accuracy": 0.8708,
+      "test_f1": 0.8708,
+      "test_auc": 0.937,
+      "gecmis": {
+        "accuracy": [
+          0.7791,
+          0.8842,
+          0.8998,
+          0.9077
+        ],
+        "loss": [
+          0.4586,
+          0.3013,
+          0.2642,
+          0.2415
+        ],
+        "val_accuracy": [
+          0.832,
+          0.8709,
+          0.8558,
+          0.8386
+        ],
+        "val_loss": [
+          0.3948,
+          0.3271,
+          0.3723,
+          0.3776
+        ]
+      },
+      "karisiklik": [
+        [
+          4321,
+          619
+        ],
+        [
+          662,
+          4314
+        ]
+      ],
+      "report": {
+        "negative": {
+          "precision": 0.8671483042343969,
+          "recall": 0.8746963562753036,
+          "f1-score": 0.8709059760153179,
+          "support": 4940.0
+        },
+        "positive": {
+          "precision": 0.8745185485505778,
+          "recall": 0.8669614147909968,
+          "f1-score": 0.8707235846200424,
+          "support": 4976.0
+        },
+        "accuracy": 0.8708148446954417,
+        "macro avg": {
+          "precision": 0.8708334263924873,
+          "recall": 0.8708288855331502,
+          "f1-score": 0.8708147803176802,
+          "support": 9916.0
+        },
+        "weighted avg": {
+          "precision": 0.8708468052143603,
+          "recall": 0.8708148446954417,
+          "f1-score": 0.8708144492320494,
+          "support": 9916.0
+        }
+      }
+    },
+    {
+      "deney": "Deney 3 (BiLSTM-64, Dropout 0.5)",
+      "lstm_birim": 64,
+      "dropout": 0.5,
+      "bidirectional": true,
+      "parametre_sayisi": 706177,
+      "calisan_epoch": 3,
+      "en_iyi_epoch": 1,
+      "en_iyi_val_loss": 0.3259,
+      "test_accuracy": 0.8632,
+      "test_f1": 0.8629,
+      "test_auc": 0.9395,
+      "gecmis": {
+        "accuracy": [
+          0.7954,
+          0.8907,
+          0.9133
+        ],
+        "loss": [
+          0.4289,
+          0.2743,
+          0.2268
+        ],
+        "val_accuracy": [
+          0.8625,
+          0.8649,
+          0.8489
+        ],
+        "val_loss": [
+          0.3259,
+          0.3443,
+          0.3921
+        ]
+      },
+      "karisiklik": [
+        [
+          4470,
+          470
+        ],
+        [
+          887,
+          4089
+        ]
+      ],
+      "report": {
+        "negative": {
+          "precision": 0.8344222512600336,
+          "recall": 0.9048582995951417,
+          "f1-score": 0.8682140429251238,
+          "support": 4940.0
+        },
+        "positive": {
+          "precision": 0.8969072164948454,
+          "recall": 0.8217443729903537,
+          "f1-score": 0.8576822233875196,
+          "support": 4976.0
+        },
+        "accuracy": 0.8631504638967326,
+        "macro avg": {
+          "precision": 0.8656647338774395,
+          "recall": 0.8633013362927477,
+          "f1-score": 0.8629481331563218,
+          "support": 9916.0
+        },
+        "weighted avg": {
+          "precision": 0.8657781595908548,
+          "recall": 0.8631504638967326,
+          "f1-score": 0.8629290152910861,
+          "support": 9916.0
+        }
+      }
+    }
+  ],
+  "ek_analiz": {
+    "zipf": {
+      "farkli_kelime": 79757,
+      "toplam_kullanim": 9252751,
+      "kapsama_10k": 0.9481,
+      "en_sik_20": [
+        [
+          "the",
+          529978
+        ],
+        [
+          "and",
+          258563
+        ],
+        [
+          "a",
+          256972
+        ],
+        [
+          "of",
+          230373
+        ],
+        [
+          "to",
+          213413
+        ],
+        [
+          "is",
+          168211
+        ],
+        [
+          "br",
+          161084
+        ],
+        [
+          "in",
+          148674
+        ],
+        [
+          "it",
+          125039
+        ],
+        [
+          "i",
+          123021
+        ],
+        [
+          "this",
+          119888
+        ],
+        [
+          "that",
+          109163
+        ],
+        [
+          "was",
+          75987
+        ],
+        [
+          "as",
+          72960
+        ],
+        [
+          "with",
+          69790
+        ],
+        [
+          "for",
+          69617
+        ],
+        [
+          "movie",
+          69329
+        ],
+        [
+          "but",
+          66594
+        ],
+        [
+          "film",
+          61572
+        ],
+        [
+          "on",
+          54118
+        ]
+      ]
+    },
+    "olasilik": {
+      "emin_orani": 0.6304,
+      "kararsiz_orani": 0.0651
+    },
+    "roc": {
+      "auc": 0.9405,
+      "en_iyi_esik": 0.51,
+      "en_iyi_esik_accuracy": 0.8693
+    },
+    "kelimeler": {
+      "en_olumsuz": [
+        [
+          "worst",
+          0.1642
+        ],
+        [
+          "waste",
+          0.2032
+        ],
+        [
+          "awful",
+          0.2173
+        ],
+        [
+          "terrible",
+          0.2349
+        ],
+        [
+          "poorly",
+          0.2399
+        ],
+        [
+          "boring",
+          0.256
+        ],
+        [
+          "bad",
+          0.278
+        ],
+        [
+          "dull",
+          0.2803
+        ],
+        [
+          "tedious",
+          0.2838
+        ],
+        [
+          "disappointing",
+          0.2864
+        ],
+        [
+          "poor",
+          0.2893
+        ],
+        [
+          "wasted",
+          0.2918
+        ],
+        [
+          "badly",
+          0.2979
+        ],
+        [
+          "disappointment",
+          0.2987
+        ],
+        [
+          "mess",
+          0.2998
+        ]
+      ],
+      "en_olumlu": [
+        [
+          "excellent",
+          0.7226
+        ],
+        [
+          "amazing",
+          0.6888
+        ],
+        [
+          "wonderful",
+          0.6871
+        ],
+        [
+          "perfect",
+          0.6773
+        ],
+        [
+          "definitely",
+          0.6564
+        ],
+        [
+          "great",
+          0.6538
+        ],
+        [
+          "fantastic",
+          0.653
+        ],
+        [
+          "gem",
+          0.6515
+        ],
+        [
+          "terrific",
+          0.6508
+        ],
+        [
+          "superb",
+          0.6475
+        ],
+        [
+          "delightful",
+          0.6438
+        ],
+        [
+          "favorite",
+          0.6431
+        ],
+        [
+          "touching",
+          0.6416
+        ],
+        [
+          "highly",
+          0.6398
+        ],
+        [
+          "perfectly",
+          0.6394
+        ]
+      ]
+    },
+    "cumleler": [
+      {
+        "cumle": "This movie was fantastic, I loved the acting and the story",
+        "olasilik": 0.7505,
+        "tahmin": "positive"
+      },
+      {
+        "cumle": "Terrible film, boring plot and a complete waste of time",
+        "olasilik": 0.0275,
+        "tahmin": "negative"
+      },
+      {
+        "cumle": "The film was not good at all",
+        "olasilik": 0.5631,
+        "tahmin": "positive"
+      },
+      {
+        "cumle": "Not bad at all, I actually enjoyed the performances",
+        "olasilik": 0.3793,
+        "tahmin": "negative"
+      }
+    ]
+  }
+}

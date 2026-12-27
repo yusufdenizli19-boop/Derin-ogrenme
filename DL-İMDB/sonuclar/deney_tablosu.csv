@@ -1,0 +1,5 @@
+﻿Deney,LSTM Birim,Dropout,Bidirectional,Parametre,Çalışan Epoch,En İyi Epoch,En İyi val_loss,Test Accuracy,Test F1,ROC-AUC
+"Baseline (LSTM-64, Dropout 0.5)",64,0.5,False,673089,3,1,0.3161,0.8681,0.8681,0.9405
+"Deney 1 (LSTM-64, Dropout 0.2)",64,0.2,False,673089,4,2,0.3139,0.869,0.869,0.9403
+"Deney 2 (LSTM-128, Dropout 0.5)",128,0.5,False,738945,4,2,0.3271,0.8708,0.8708,0.937
+"Deney 3 (BiLSTM-64, Dropout 0.5)",64,0.5,True,706177,3,1,0.3259,0.8632,0.8629,0.9395

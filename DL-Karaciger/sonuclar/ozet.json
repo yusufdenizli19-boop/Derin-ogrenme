@@ -1,0 +1,205 @@
+{
+  "seed": 26,
+  "eda": {
+    "satir_sayisi": 583,
+    "sutun_sayisi": 11,
+    "tekrar_eden_satir": 13,
+    "eksik_degerler_once": {
+      "Albumin_and_Globulin_Ratio": 4
+    },
+    "sinif_dagilimi": {
+      "Hasta (1)": 416,
+      "Hasta Degil (0)": 167
+    },
+    "cinsiyet_dagilimi": {
+      "Male": 441,
+      "Female": 142
+    }
+  },
+  "split": {
+    "train": 408,
+    "test": 175,
+    "features": [
+      "Age",
+      "Total_Bilirubin",
+      "Direct_Bilirubin",
+      "Alkaline_Phosphotase",
+      "Alamine_Aminotransferase",
+      "Aspartate_Aminotransferase",
+      "Total_Protiens",
+      "Albumin",
+      "Albumin_and_Globulin_Ratio",
+      "Gender_Male"
+    ]
+  },
+  "class_weight": {
+    "0": 1.7435897435897436,
+    "1": 0.7010309278350515
+  },
+  "mlp_durdugu_epoch": 63,
+  "mlp_parametre_sayisi": 897,
+  "test_sonuclari": {
+    "Lojistik Regresyon": {
+      "Accuracy": 0.6057142857142858,
+      "Precision": 0.8783783783783784,
+      "Recall": 0.52,
+      "Specificity": 0.82,
+      "F1": 0.6532663316582915,
+      "ROC-AUC": 0.72736,
+      "CM": [
+        [
+          41,
+          9
+        ],
+        [
+          60,
+          65
+        ]
+      ]
+    },
+    "Random Forest": {
+      "Accuracy": 0.6857142857142857,
+      "Precision": 0.8125,
+      "Recall": 0.728,
+      "Specificity": 0.58,
+      "F1": 0.7679324894514767,
+      "ROC-AUC": 0.74752,
+      "CM": [
+        [
+          29,
+          21
+        ],
+        [
+          34,
+          91
+        ]
+      ]
+    },
+    "SVM (RBF)": {
+      "Accuracy": 0.7314285714285714,
+      "Precision": 0.7407407407407407,
+      "Recall": 0.96,
+      "Specificity": 0.16,
+      "F1": 0.8362369337979094,
+      "ROC-AUC": 0.75408,
+      "CM": [
+        [
+          8,
+          42
+        ],
+        [
+          5,
+          120
+        ]
+      ]
+    },
+    "MLP (Derin Öğrenme)": {
+      "Accuracy": 0.6285714285714286,
+      "Precision": 0.8658536585365854,
+      "Recall": 0.568,
+      "Specificity": 0.78,
+      "F1": 0.6859903381642513,
+      "ROC-AUC": 0.71712,
+      "CM": [
+        [
+          39,
+          11
+        ],
+        [
+          54,
+          71
+        ]
+      ]
+    }
+  },
+  "cv_ozet": {
+    "Lojistik Regresyon": {
+      "Accuracy": {
+        "mean": 0.6329,
+        "std": 0.0371
+      },
+      "Precision": {
+        "mean": 0.8869,
+        "std": 0.0656
+      },
+      "Recall": {
+        "mean": 0.5646,
+        "std": 0.0875
+      },
+      "F1": {
+        "mean": 0.684,
+        "std": 0.053
+      },
+      "ROC-AUC": {
+        "mean": 0.7535,
+        "std": 0.0441
+      }
+    },
+    "MLP (Derin Öğrenme)": {
+      "Accuracy": {
+        "mean": 0.6432,
+        "std": 0.0433
+      },
+      "Precision": {
+        "mean": 0.8772,
+        "std": 0.0512
+      },
+      "Recall": {
+        "mean": 0.5863,
+        "std": 0.0821
+      },
+      "F1": {
+        "mean": 0.6985,
+        "std": 0.0533
+      },
+      "ROC-AUC": {
+        "mean": 0.7154,
+        "std": 0.028
+      }
+    },
+    "Random Forest": {
+      "Accuracy": {
+        "mean": 0.6981,
+        "std": 0.0223
+      },
+      "Precision": {
+        "mean": 0.8329,
+        "std": 0.025
+      },
+      "Recall": {
+        "mean": 0.7235,
+        "std": 0.0457
+      },
+      "F1": {
+        "mean": 0.7732,
+        "std": 0.0226
+      },
+      "ROC-AUC": {
+        "mean": 0.7566,
+        "std": 0.034
+      }
+    },
+    "SVM (RBF)": {
+      "Accuracy": {
+        "mean": 0.6226,
+        "std": 0.0657
+      },
+      "Precision": {
+        "mean": 0.9166,
+        "std": 0.0606
+      },
+      "Recall": {
+        "mean": 0.5215,
+        "std": 0.0977
+      },
+      "F1": {
+        "mean": 0.6592,
+        "std": 0.0844
+      },
+      "ROC-AUC": {
+        "mean": 0.7437,
+        "std": 0.0506
+      }
+    }
+  }
+}
