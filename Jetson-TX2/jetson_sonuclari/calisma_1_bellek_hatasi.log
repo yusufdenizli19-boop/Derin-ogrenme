@@ -1,0 +1,171 @@
+2026-12-07 15:30:23.346610: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:23.362342: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:23.362629: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+TensorFlow sürümü: 2.7.0
+GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/imdb.npz
+   16384/17464789 [..............................] - ETA: 1:31   49152/17464789 [..............................] - ETA: 1:16   81920/17464789 [..............................] - ETA: 1:14  131072/17464789 [..............................] - ETA: 53s   163840/17464789 [..............................] - ETA: 48s  212992/17464789 [..............................] - ETA: 41s  262144/17464789 [..............................] - ETA: 36s  376832/17464789 [..............................] - ETA: 27s  475136/17464789 [..............................] - ETA: 23s  647168/17464789 [>.............................] - ETA: 18s  860160/17464789 [>.............................] - ETA: 14s 1146880/17464789 [>.............................] - ETA: 11s 1474560/17464789 [=>............................] - ETA: 9s  1900544/17464789 [==>...........................] - ETA: 7s 2318336/17464789 [==>...........................] - ETA: 6s 2777088/17464789 [===>..........................] - ETA: 5s 2842624/17464789 [===>..........................] - ETA: 6s 3776512/17464789 [=====>........................] - ETA: 4s 4341760/17464789 [======>.......................] - ETA: 3s 4358144/17464789 [======>.......................] - ETA: 4s 4915200/17464789 [=======>......................] - ETA: 3s 5177344/17464789 [=======>......................] - ETA: 3s 5455872/17464789 [========>.....................] - ETA: 3s 5718016/17464789 [========>.....................] - ETA: 3s 5750784/17464789 [========>.....................] - ETA: 3s 6045696/17464789 [=========>....................] - ETA: 3s 6144000/17464789 [=========>....................] - ETA: 3s 6553600/17464789 [==========>...................] - ETA: 3s 6799360/17464789 [==========>...................] - ETA: 2s 7045120/17464789 [===========>..................] - ETA: 2s 7290880/17464789 [===========>..................] - ETA: 2s 7536640/17464789 [===========>..................] - ETA: 2s 7782400/17464789 [============>.................] - ETA: 2s 8028160/17464789 [============>.................] - ETA: 2s 8241152/17464789 [=============>................] - ETA: 2s 8495104/17464789 [=============>................] - ETA: 2s 8732672/17464789 [==============>...............] - ETA: 2s 9068544/17464789 [==============>...............] - ETA: 2s 9519104/17464789 [===============>..............] - ETA: 2s 9846784/17464789 [===============>..............] - ETA: 1s10338304/17464789 [================>.............] - ETA: 1s10813440/17464789 [=================>............] - ETA: 1s11239424/17464789 [==================>...........] - ETA: 1s11681792/17464789 [===================>..........] - ETA: 1s12140544/17464789 [===================>..........] - ETA: 1s12632064/17464789 [====================>.........] - ETA: 1s13074432/17464789 [=====================>........] - ETA: 0s13500416/17464789 [======================>.......] - ETA: 0s13942784/17464789 [======================>.......] - ETA: 0s14368768/17464789 [=======================>......] - ETA: 0s14761984/17464789 [========================>.....] - ETA: 0s15187968/17464789 [=========================>....] - ETA: 0s15564800/17464789 [=========================>....] - ETA: 0s16039936/17464789 [==========================>...] - ETA: 0s16482304/17464789 [===========================>..] - ETA: 0s16973824/17464789 [============================>.] - ETA: 0s17448960/17464789 [============================>.] - ETA: 0s17465344/17464789 [==============================] - 3s 0us/step
+17473536/17464789 [==============================] - 3s 0us/step
+[1, 14, 22, 16, 43, 530, 973, 1622, 1385, 65, 458, 4468, 66, 3941, 4, 173, 36, 256, 5, 25, 100, 43, 838, 112, 50, 670, 2, 9, 35, 480, 284, 5, 150, 4, 172, 112, 167, 2, 336, 385, 39, 4, 172, 4536, 1111, 17, 546, 38, 13, 447, 4, 192, 50, 16, 6, 147, 2025, 19, 14, 22, 4, 1920, 4613, 469, 4, 22, 71, 87, 12, 16, 43, 530, 38, 76, 15, 13, 1247, 4, 22, 17, 515, 17, 12, 16, 626, 18, 2, 5, 62, 386, 12, 8, 316, 8, 106, 5, 4, 2223, 5244, 16, 480, 66, 3785, 33, 4, 130, 12, 16, 38, 619, 5, 25, 124, 51, 36, 135, 48, 25, 1415, 33, 6, 22, 12, 215, 28, 77, 52, 5, 14, 407, 16, 82, 2, 8, 4, 107, 117, 5952, 15, 256, 4, 2, 7, 3766, 5, 723, 36, 71, 43, 530, 476, 26, 400, 317, 46, 7, 4, 2, 1029, 13, 104, 88, 4, 381, 15, 297, 98, 32, 2071, 56, 26, 141, 6, 194, 7486, 18, 4, 226, 22, 21, 134, 476, 26, 480, 5, 144, 30, 5535, 18, 51, 36, 28, 224, 92, 25, 104, 4, 226, 65, 16, 38, 1334, 88, 12, 16, 283, 5, 16, 4472, 113, 103, 32, 15, 16, 5345, 19, 178, 32]
+1
+9999
+[grafik kaydedildi] /home/nvidia/imdb_v2/grafikler/01.png
+En kısa: 11, en uzun: 2494, ortalama: 238.7 kelime
+Sözlük dışı (bilinmeyen, indeks=2) kelime oranı: %5.72
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/imdb_word_index.json
+  16384/1641221 [..............................] - ETA: 0s 188416/1641221 [==>...........................] - ETA: 0s 589824/1641221 [=========>....................] - ETA: 0s1040384/1641221 [==================>...........] - ETA: 0s1556480/1641221 [===========================>..] - ETA: 0s1646592/1641221 [==============================] - 0s 0us/step
+1654784/1641221 [==============================] - 0s 0us/step
+2026-12-07 15:30:53.148825: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:53.149146: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:53.149320: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:55.598534: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:55.598877: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:55.599088: I tensorflow/stream_executor/cuda/cuda_gpu_executor.cc:1019] ARM64 does not support NUMA - returning NUMA node zero
+2026-12-07 15:30:55.607480: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1525] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 407 MB memory:  -> device: 0, name: NVIDIA Tegra X2, pci bus id: 0000:00:00.0, compute capability: 6.2
+2026-12-07 15:30:57.621123: W tensorflow/core/framework/cpu_allocator_impl.cc:82] Allocation of 600000000 exceeds 10% of free system memory.
+2026-12-07 15:31:08.126999: W tensorflow/core/common_runtime/bfc_allocator.cc:463] Allocator (GPU_0_bfc) ran out of memory trying to allocate 572.20MiB (rounded to 600000000)requested by op _EagerConst
+If the cause is memory fragmentation maybe the environment variable 'TF_GPU_ALLOCATOR=cuda_malloc_async' will improve the situation. 
+Current allocation summary follows.
+Current allocation summary follows.
+2026-12-07 15:31:08.127373: I tensorflow/core/common_runtime/bfc_allocator.cc:1010] BFCAllocator dump for GPU_0_bfc
+2026-12-07 15:31:08.127566: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (256): 	Total Chunks: 16, Chunks in use: 15. 4.0KiB allocated for chunks. 3.8KiB in use in bin. 248B client-requested in use in bin.
+2026-12-07 15:31:08.127876: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (512): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.128081: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (1024): 	Total Chunks: 2, Chunks in use: 2. 2.2KiB allocated for chunks. 2.2KiB in use in bin. 2.0KiB client-requested in use in bin.
+2026-12-07 15:31:08.128240: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (2048): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.128505: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (4096): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.128657: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (8192): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.128799: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (16384): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.128939: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (32768): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129080: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (65536): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129219: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (131072): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129360: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (262144): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129526: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (524288): 	Total Chunks: 1, Chunks in use: 1. 795.8KiB allocated for chunks. 795.8KiB in use in bin. 625.0KiB client-requested in use in bin.
+2026-12-07 15:31:08.129680: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (1048576): 	Total Chunks: 1, Chunks in use: 0. 1.22MiB allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129823: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (2097152): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.129974: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (4194304): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130113: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (8388608): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130252: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (16777216): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130389: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (33554432): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130528: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (67108864): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130666: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (134217728): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130803: I tensorflow/core/common_runtime/bfc_allocator.cc:1017] Bin (268435456): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-12-07 15:31:08.130957: I tensorflow/core/common_runtime/bfc_allocator.cc:1033] Bin for 572.20MiB was 256.00MiB, Chunk State: 
+2026-12-07 15:31:08.131088: I tensorflow/core/common_runtime/bfc_allocator.cc:1046] Next region of size 2097152
+2026-12-07 15:31:08.131260: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0000 of size 256 next 1
+2026-12-07 15:31:08.131460: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0100 of size 1280 next 2
+2026-12-07 15:31:08.131596: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0600 of size 256 next 3
+2026-12-07 15:31:08.131726: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0700 of size 256 next 4
+2026-12-07 15:31:08.131944: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0800 of size 256 next 5
+2026-12-07 15:31:08.132039: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0900 of size 256 next 6
+2026-12-07 15:31:08.132128: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0a00 of size 256 next 8
+2026-12-07 15:31:08.132216: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0b00 of size 256 next 9
+2026-12-07 15:31:08.132307: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0c00 of size 256 next 10
+2026-12-07 15:31:08.132396: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0d00 of size 256 next 11
+2026-12-07 15:31:08.132485: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0e00 of size 256 next 14
+2026-12-07 15:31:08.132573: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd0f00 of size 256 next 15
+2026-12-07 15:31:08.132662: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd1000 of size 256 next 16
+2026-12-07 15:31:08.132751: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd1100 of size 256 next 17
+2026-12-07 15:31:08.132840: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd1200 of size 256 next 18
+2026-12-07 15:31:08.132928: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd1300 of size 256 next 19
+2026-12-07 15:31:08.133016: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] Free  at f00fd1400 of size 256 next 12
+2026-12-07 15:31:08.133109: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f00fd1500 of size 1024 next 13
+2026-12-07 15:31:08.133204: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] Free  at f00fd1900 of size 1275904 next 7
+2026-12-07 15:31:08.133298: I tensorflow/core/common_runtime/bfc_allocator.cc:1066] InUse at f01109100 of size 814848 next 18446744073709551615
+2026-12-07 15:31:08.133386: I tensorflow/core/common_runtime/bfc_allocator.cc:1071]      Summary of in-use Chunks by size: 
+2026-12-07 15:31:08.133488: I tensorflow/core/common_runtime/bfc_allocator.cc:1074] 15 Chunks of size 256 totalling 3.8KiB
+2026-12-07 15:31:08.133592: I tensorflow/core/common_runtime/bfc_allocator.cc:1074] 1 Chunks of size 1024 totalling 1.0KiB
+2026-12-07 15:31:08.133694: I tensorflow/core/common_runtime/bfc_allocator.cc:1074] 1 Chunks of size 1280 totalling 1.2KiB
+2026-12-07 15:31:08.133800: I tensorflow/core/common_runtime/bfc_allocator.cc:1074] 1 Chunks of size 814848 totalling 795.8KiB
+2026-12-07 15:31:08.133902: I tensorflow/core/common_runtime/bfc_allocator.cc:1078] Sum Total of in-use chunks: 801.8KiB
+2026-12-07 15:31:08.133993: I tensorflow/core/common_runtime/bfc_allocator.cc:1080] total_region_allocated_bytes_: 2097152 memory_limit_: 426815488 available bytes: 424718336 curr_region_allocation_bytes_: 4194304
+2026-12-07 15:31:08.134110: I tensorflow/core/common_runtime/bfc_allocator.cc:1086] Stats: 
+Limit:                       426815488
+InUse:                          820992
+MaxInUse:                      2096896
+NumAllocs:                          27
+MaxAllocSize:                   814848
+Reserved:                            0
+PeakReserved:                        0
+LargestFreeBlock:                    0
+
+2026-12-07 15:31:08.134211: W tensorflow/core/common_runtime/bfc_allocator.cc:475] *____________________________________________________________*******************************xxxxxxxx
+İlk yorumun ilk 12 indeksi ve karşılığı:
+      1  ->  <başlangıç>
+     14  ->  this
+     22  ->  film
+     16  ->  was
+     43  ->  just
+    530  ->  brilliant
+    973  ->  casting
+   1622  ->  location
+   1385  ->  scenery
+     65  ->  story
+    458  ->  direction
+   4468  ->  everyone's
+[grafik kaydedildi] /home/nvidia/imdb_v2/grafikler/02.png
+[0. 1. 1. ... 0. 0. 0.]
+[[0. 1. 0. 1. 1. 0.]
+ [1. 0. 1. 0. 0. 0.]]
+[grafik kaydedildi] /home/nvidia/imdb_v2/grafikler/03.png
+Matrisin %1.32 kadarı 1, geri kalanı 0'dır (seyrek temsil).
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ dense (Dense)               (None, 16)                160016    
+                                                                 
+ dropout (Dropout)           (None, 16)                0         
+                                                                 
+ dense_1 (Dense)             (None, 16)                272       
+                                                                 
+ dropout_1 (Dropout)         (None, 16)                0         
+                                                                 
+ dense_2 (Dense)             (None, 1)                 17        
+                                                                 
+=================================================================
+Total params: 160,305
+Trainable params: 160,305
+Non-trainable params: 0
+_________________________________________________________________
+[grafik kaydedildi] /home/nvidia/imdb_v2/grafikler/04.png
+[grafik kaydedildi] /home/nvidia/imdb_v2/grafikler/05.png
+Traceback (most recent call last):
+  File "IMDB_gelistirilmis_v2_jetson.py", line 298, in <module>
+    validation_data=(x_val, y_val))  # Her epoch sonunda modelin görmediği doğrulama verisi üzerinde kayıp ve doğruluğu ölçer
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/training.py", line 1180, in fit
+    steps_per_execution=self._steps_per_execution)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/data_adapter.py", line 1403, in get_data_handler
+    return DataHandler(*args, **kwargs)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/data_adapter.py", line 1165, in __init__
+    model=model)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/data_adapter.py", line 235, in __init__
+    x, y, sample_weights = _process_tensorlike((x, y, sample_weights))
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/data_adapter.py", line 1047, in _process_tensorlike
+    inputs = tf.nest.map_structure(_convert_single_tensor, inputs)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/util/nest.py", line 869, in map_structure
+    structure[0], [func(*x) for x in entries],
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/util/nest.py", line 869, in <listcomp>
+    structure[0], [func(*x) for x in entries],
+  File "/home/nvidia/.local/lib/python3.6/site-packages/keras/engine/data_adapter.py", line 1042, in _convert_single_tensor
+    return tf.convert_to_tensor(x, dtype=dtype)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/util/dispatch.py", line 1096, in op_dispatch_handler
+    return dispatch_target(*args, **kwargs)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/ops.py", line 1486, in convert_to_tensor_v2_with_dispatch
+    value, dtype=dtype, dtype_hint=dtype_hint, name=name)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/ops.py", line 1496, in convert_to_tensor_v2
+    as_ref=False)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/profiler/trace.py", line 163, in wrapped
+    return func(*args, **kwargs)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/ops.py", line 1621, in convert_to_tensor
+    ret = conversion_func(value, dtype=dtype, name=name, as_ref=as_ref)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/tensor_conversion_registry.py", line 52, in _default_conversion_function
+    return constant_op.constant(value, dtype, name=name)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/constant_op.py", line 272, in constant
+    allow_broadcast=True)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/constant_op.py", line 283, in _constant_impl
+    return _constant_eager_impl(ctx, value, dtype, shape, verify_shape)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/constant_op.py", line 308, in _constant_eager_impl
+    t = convert_to_eager_tensor(value, ctx, dtype)
+  File "/home/nvidia/.local/lib/python3.6/site-packages/tensorflow/python/framework/constant_op.py", line 106, in convert_to_eager_tensor
+    return ops.EagerTensor(value, ctx.device_name, dtype)
+tensorflow.python.framework.errors_impl.InternalError: Failed copying input tensor from /job:localhost/replica:0/task:0/device:CPU:0 to /job:localhost/replica:0/task:0/device:GPU:0 in order to run _EagerConst: Dst tensor is not initialized.
